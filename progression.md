@@ -21,7 +21,7 @@ theme: uncover
 
 ---
 
-## Hébergement   
+## Hébergement      
 
 __Checklist :__   
 
