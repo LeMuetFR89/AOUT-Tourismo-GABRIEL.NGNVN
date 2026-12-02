@@ -51,3 +51,8 @@ __Checklist :__
     - Difficulté à Push, réglé en utilisant "Pull"
 
 ---
+
+## AUTRES
+
+    Merge inconnue : +1
+---
