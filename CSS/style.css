@@ -120,9 +120,13 @@ main
 {
     width: 500px;
     border-radius:50px ;
-    
 }
-
+.hotelsun:hover
+{
+   width: 480px;
+   color: aqua;
+    gap: 2px;
+}
 
 .prix{
     display: flex;
@@ -133,6 +137,14 @@ main
     display: flex;
     align-items: center;
     flex-direction: column;
+}
+
+.her{
+    border-radius: 30px;
+    margin-left: 20px;
+}
+.df{
+    height: 300px;
 }
 /*************************************************************
                         FOOTER
