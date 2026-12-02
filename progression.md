@@ -25,7 +25,7 @@ theme: uncover
 
 __Checklist :__
 
-    - 4 établissement et contenue
+    - 4 établissement et contenue 
 
 
 ---
@@ -34,7 +34,7 @@ __Checklist :__
 
 __Checklist :__
 
-    - Texte
+    - Comment Aller : FINI
 
 ---
 
@@ -42,7 +42,7 @@ __Checklist :__
 
 __Checklist :__
 
-    - Texte
+    - En cours...
 
 ---
 
