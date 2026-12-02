@@ -25,7 +25,7 @@ theme: uncover
 
 __Checklist :__
 
-    - 4 établissement et contenue 
+    - 4 établissement et contenue : WIP
 
 
 ---
