@@ -25,7 +25,7 @@ theme: uncover
 
 __Checklist :__   
 
-    - 4 établissement et contenue : WIP
+    - 4 établissement et contenue : FINI
 
 
 ---
@@ -42,7 +42,7 @@ __Checklist :__
 
 __Checklist :__
 
-    - En cours...
+    FINI.
 
 ---
 
